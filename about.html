@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About | Sensory Friendly Campus Study Spot Guide</title>
+    <meta name="description" content="What this guide is for, what each rating means, and how the site was built to be accessible.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <p class="site-title">Sensory Friendly Study Spots</p>
+            <nav aria-label="Main">
+                <ul class="nav-list">
+                    <li><a href="index.html">Explore</a></li>
+                    <li><a href="about.html" aria-current="page">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+        <main id="main">
+            <div class="container about-content">
+                <h1>About this guide</h1>
+
+                <section aria-labelledby="purpose-heading">
+                    <h2 id="purpose-heading">Project purpose</h2>
+                    <p>
+                        Not every study space works for every student. Loud rooms, harsh
+                        lights and crowds can make it hard to focus. This guide helps
+                        students pick a campus study spot by the things that affect comfort:
+                        noise, lighting, foot traffic, seating and accessibility features.
+                    </p>
+                </section>
+
+                <section aria-labelledby="users-heading">
+                    <h2 id="users-heading">Who it is for</h2>
+                    <ul>
+                        <li>Students who are sensitive to noise, bright light or crowded spaces.</li>
+                        <li>Students looking for a quiet, low-traffic place to work.</li>
+                        <li>Students who browse with a keyboard or a screen reader.</li>
+                        <li>Students who need an accessible entrance, adjustable seating or outlets.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="ratings-heading">
+                    <h2 id="ratings-heading">What each rating means</h2>
+
+                    <h3>Noise level</h3>  
+                    <dl>
+                        <dt>Low</dt>
+                        <dd>Silent or whisper-only. Little background sound.</dd>
+
+                        <dt>Medium</dt>
+                        <dd>Quiet conversation and some background sound.</dd>
+
+                        <dt>High</dt>
+                        <dd>Regular conversation, music or kitchen noise.</dd>
+                    </dl>
+                    
+                    <h3>Lighting</h3>
+                    <dl>
+                        <dt>Natural</dt>
+                        <dd>Mostly daylight from windows, or an outdoor space.</dd>
+                        <dt>Soft</dt>
+                        <dd>Dim or warm indoor light, such as lamps.</dd>
+                        <dt>Bright</dt>
+                        <dd>Strong overhead lighting across the whole room.</dd>
+                    </dl>
+
+                    <h3>Traffic level</h3>
+                    <dl>
+                        <dt>Low</dt>
+                        <dd>Few people walk through. Seats are usually free.</dd>
+                        <dt>Medium</dt>
+                        <dd>A steady flow of people at busy times of day.</dd>
+                        <dt>High</dt>
+                        <dd>People pass by often. Seats fill up quickly.</dd>
+                    </dl>
+
+                    <h3>Features</h3>
+                    <dl>
+                        <dt>Outlets</dt>
+                        <dd>Power outlets are within reach of most seats.</dd>
+                        <dt>Accessible entrance</dt>
+                        <dd>The space can be reached without stairs.</dd>
+                        <dt>Adjustable seating</dt>
+                        <dd>At least some desks or chairs can change height.</dd>
+                    </dl>                    
+                </section>
+
+                <section aria-labelledby="data-heading">
+                    <h2 id="data-heading">About the data</h2>
+                    <p>
+                        The ten locations on this site are made-up examples written for a
+                        class project. They do not describe real rooms, and they do not show
+                        live opening hours or how busy a space is right now. Noise, light and
+                        crowds also change with the time of day, so treat each rating as a
+                        typical description, not a promise.
+                    </p>
+                </section>
+            
+                <section aria-labelledby="a11y-heading">
+                    <h2 id="a11y-heading">Accessibility decisions</h2>
+                    <ul>
+                        <li>Every page starts with a skip link and uses landmarks and ordered headings.</li>
+                        <li>Filters are native radio buttons and checkboxes with visible labels, grouped with fieldset and legend.</li>
+                        <li>The number of matching spots is announced to screen readers when a filter changes.</li>
+                        <li>Changing a filter never moves keyboard focus.</li>
+                        <li>Ratings are always written as text, never shown by color alone.</li>
+                        <li>Text and focus outlines meet WCAG AA contrast.</li>
+                        <li>The layout reflows at 320 pixels wide and at 200% zoom without sideways scrolling.</li>
+                        <li>The only motion is a short card shadow transition, which is turned off when reduced motion is requested.</li>
+                    </ul>
+                </section>
+            
+                <section aria-labelledby="sources-heading">
+                    <h2 id="sources-heading">Data and image sources</h2>
+                    <ul>
+                        <li>Location data: made-up sample data written for this class project.</li>
+                        <li>Images: original SVG illustrations made for this project.</li>
+                        <li>
+                            Guidelines consulted:
+                            <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a>.
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="container">
+                <p>SI 539 final project.</p>
+            </div>
+        </footer>
+</body>
+</html>

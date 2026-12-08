@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Explore | Sensory Friendly Campus Study Spot Guide</title>
+    <meta name="description" content="Filter campus study spots by noise, lighting, foot traffic and accessibility features.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <p class="site-title">Sensory Friendly Study Spots</p>
+            <nav aria-label="Main">
+                <ul class="nav-list">
+                    <li><a href="index.html" aria-current="page">Explore</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="container intro">
+            <h1>Find a study spot that feels right</h1>
+            <p>
+                Choose the noise level, lighting, foot traffic and features you need.
+                The list below updates as soon as you change a filter.
+            </p>
+        </section>
+
+        <section class="container" aria-labelledby="filters-heading">
+            <h2 id="filters-heading">Filter study spots</h2>
+
+            <form id="filter-form" class="filter-form">
+                <fieldset>
+                    <legend>Noise level</legend>
+                    <label><input type="radio" name="noise" value="any" checked> Any</label>
+                    <label><input type="radio" name="noise" value="low"> Low</label>
+                    <label><input type="radio" name="noise" value="medium"> Medium</label>
+                    <label><input type="radio" name="noise" value="high"> High</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Lighting</legend>
+                    <label><input type="radio" name="lighting" value="any" checked> Any</label>
+                    <label><input type="radio" name="lighting" value="natural"> Natural</label>
+                    <label><input type="radio" name="lighting" value="soft"> Soft</label>
+                    <label><input type="radio" name="lighting" value="bright"> Bright</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Traffic level</legend>
+                    <label><input type="radio" name="traffic" value="any" checked> Any</label>
+                    <label><input type="radio" name="traffic" value="low"> Low</label>
+                    <label><input type="radio" name="traffic" value="medium"> Medium</label>
+                    <label><input type="radio" name="traffic" value="high"> High</label>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Features</legend>
+                    <label><input type="checkbox" name="features" value="outlets"> Outlets</label>
+                    <label><input type="checkbox" name="features" value="accessible-entrance"> Accessible entrance</label>
+                    <label><input type="checkbox" name="features" value="adjustable-seating"> Adjustable seating</label>
+                </fieldset>
+
+                <button type="button" id="reset-button" class="button">Reset Filters</button>
+            </form>
+        </section>
+
+        <section class="container" aria-labelledby="results-heading">
+            <h2 id="results-heading">Study spots</h2>
+
+            <div>
+                <p id="results-status" class="results-status">10 study spots found</p>
+                <p id="empty-message" class="empty-message is-hidden">
+                    No study spots match all of these filters. Try removing a filter, or use the Reset Filters button to see every spot again.
+                </p>
+            </div>
+
+            <!-- Hidden from view. Screen readers read the message placed here. -->
+            <p id="live-status" class="visually-hidden" role="status"></p>
+
+            <div class="card-grid">
+                <article class="card" data-noise="low" data-lighting="natural" data-traffic="low" data-features="outlets accessible-entrance">
+                    <img src="images/location-01.svg" width="600" height="360" alt="A single desk and chair beside a large window on a calm, empty floor.">
+                    <div class="card-body">
+                        <h3>Quiet Library Floor</h3>
+                        <p class="card-building">North Library, 4th floor</p>
+                        <p>Individual desks near the windows on a silent floor.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Low</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Natural</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Low</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Individual</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Outlets</li>
+                            <li><span aria-hidden="true">✓</span> Accessible entrance</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card" data-noise="medium" data-lighting="natural" data-traffic="medium" data-features="accessible-entrance">
+                    <img src="images/location-02.svg" width="600" height="360" alt="A lounge with a wide window, a low table and two soft chairs.">
+                    <div class="card-body">
+                        <h3>Window Study Lounge</h3>
+                        <p class="card-building">Hayes Hall, 1st floor</p>
+                        <p>Soft chairs and shared tables along a wall of windows.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Medium</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Natural</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Medium</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Mixed</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Accessible entrance</li>
+                        </ul>
+                    </div>
+                </article>                
+
+                <article class="card" data-noise="low" data-lighting="soft" data-traffic="low" data-features="adjustable-seating">
+                    <img src="images/location-03.svg" width="600" height="360" alt="A small dim room with one desk lit by a warm floor lamp.">
+                    <div class="card-body">
+                        <h3>Small Reading Room</h3>
+                        <p class="card-building">North Library, 2nd floor</p>
+                        <p>A small lamp-lit room with a few height-adjustable desks.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Low</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Soft</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Low</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Individual</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Adjustable seating</li>
+                        </ul>
+                    </div>
+                </article>
+                
+                <article class="card" data-noise="high" data-lighting="bright" data-traffic="high" data-features="outlets accessible-entrance">
+                    <img src="images/location-04.svg" width="600" height="360" alt="A large open hall with rows of ceiling lights and several group tables.">
+                    <div class="card-body">
+                        <h3>Student Commons</h3>
+                        <p class="card-building">Student Union, ground floor</p>
+                        <p>A busy open hall with large tables for group work.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: High</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Bright</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: High</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Group</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Outlets</li>
+                            <li><span aria-hidden="true">✓</span> Accessible entrance</li>
+                        </ul>
+                    </div>
+                </article>
+                
+                <article class="card" data-noise="medium" data-lighting="natural" data-traffic="medium" data-features="accessible-entrance">
+                    <img src="images/location-05.svg" width="600" height="360" alt="An outdoor table under a tree in an open courtyard.">
+                    <div class="card-body">
+                        <h3>Courtyard Tables</h3>
+                        <p class="card-building">Science Quad, outdoors</p>
+                        <p>Outdoor picnic tables in the shade, reached by a level path.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Medium</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Natural</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Medium</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Group</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Accessible entrance</li>
+                        </ul>
+                    </div>
+                </article>
+                
+                <article class="card" data-noise="low" data-lighting="soft" data-traffic="low" data-features="outlets">
+                    <img src="images/location-06.svg" width="600" height="360" alt="A windowless room with a long desk and a soft lamp glow.">
+                    <div class="card-body">
+                        <h3>Basement Study Zone</h3>
+                        <p class="card-building">Engineering Building, lower level</p>
+                        <p>A quiet windowless area with desks and a few shared tables.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Low</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Soft</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Low</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Mixed</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Outlets</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card" data-noise="medium" data-lighting="soft" data-traffic="high" data-features="outlets accessible-entrance">
+                    <img src="images/location-07.svg" width="600" height="360" alt="A side room with small round tables under warm hanging lights.">
+                    <div class="card-body">
+                        <h3>Cafe Side Room</h3>
+                        <p class="card-building">Arts Center, 1st floor</p>
+                        <p>Small tables next to the cafe, with food and drinks nearby.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Medium</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Soft</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: High</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Mixed</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Outlets</li>
+                            <li><span aria-hidden="true">✓</span> Accessible entrance</li>
+                        </ul>
+                    </div>
+                </article>
+                
+                <article class="card" data-noise="low" data-lighting="natural" data-traffic="low" data-features="outlets">
+                    <img src="images/location-08.svg" width="600" height="360" alt="A narrow corner with one small desk under a tall window.">
+                    <div class="card-body">
+                        <h3>Upper Floor Nook</h3>
+                        <p class="card-building">Hayes Hall, 3rd floor</p>
+                        <p>A tucked-away corner with only four seats, reached by stairs.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Low</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Natural</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Low</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Individual</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Outlets</li>
+                        </ul>
+                    </div>
+                </article>
+                
+                <article class="card" data-noise="medium" data-lighting="bright" data-traffic="medium" data-features="outlets accessible-entrance">
+                    <img src="images/location-09.svg" width="600" height="360" alt="A brightly lit room with a whiteboard and a shared group table.">
+                    <div class="card-body">
+                        <h3>Collaboration Room</h3>
+                        <p class="card-building">Engineering Building, 2nd floor</p>
+                        <p>A bright room with a whiteboard and one large shared table.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Medium</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Bright</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Medium</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Group</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Outlets</li>
+                            <li><span aria-hidden="true">✓</span> Accessible entrance</li>
+                        </ul>
+                    </div>
+                </article>  
+                
+                <article class="card" data-noise="low" data-lighting="soft" data-traffic="medium" data-features="outlets accessible-entrance adjustable-seating">
+                    <img src="images/location-10.svg" width="600" height="360" alt="A softly lit lab with a wide desk and plenty of open floor space.">
+                    <div class="card-body">
+                        <h3>Accessible Study Lab</h3>
+                        <p class="card-building">Student Union, 2nd floor</p>
+                        <p>Wide aisles, dimmable lights and height-adjustable desks.</p>
+                        <ul class="tag-list">
+                            <li><span aria-hidden="true">♪</span> Noise: Low</li>
+                            <li><span aria-hidden="true">☼</span> Lighting: Soft</li>
+                            <li><span aria-hidden="true">⇄</span> Traffic: Medium</li>
+                            <li><span aria-hidden="true">▢</span> Seating: Mixed</li>
+                        </ul>
+                        <ul class="feature-list">
+                            <li><span aria-hidden="true">✓</span> Outlets</li>
+                            <li><span aria-hidden="true">✓</span> Accessible entrance</li>
+                            <li><span aria-hidden="true">✓</span> Adjustable seating</li>
+                        </ul>
+                    </div>
+                </article>             
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>SI 539 final project. Locations are sample data for a class demo.</p>
+        </div>
+    </footer>
+
+    <script src="js/filters.js"></script>
+</body>
+</html>
